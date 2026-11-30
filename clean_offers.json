@@ -1,23 +1,23 @@
 {
-    "updated_at": "2026-11-29 16:52:25",
-    "total_offers": 76,
+    "updated_at": "2026-11-30 21:01:52",
+    "total_offers": 75,
     "offers": [
         {
             "title": "Κέρδος 15%",
-            "price": "1,05 €",
+            "price": "2,29 €",
             "all_prices": [
-                "1,05 €"
+                "2,29 €"
             ],
-            "image": "https://static.ab.gr/medias/sys_master/products/he6/h8a/10530685517854.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "image": "https://static.ab.gr/medias/sys_master/products/h76/h11/10425248022558.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
             "title": "Κέρδος 20%",
-            "price": "13,5 €",
+            "price": "9,35 €",
             "all_prices": [
-                "13,5 €"
+                "9,35 €"
             ],
-            "image": "https://static.ab.gr/medias/sys_master/hfa/h05/9959406403614.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "image": "https://static.ab.gr/medias/sys_master/products/hb2/h4b/10509207273502.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
@@ -30,15 +30,6 @@
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
-            "title": "Κέρδος 25%",
-            "price": "4,50 €",
-            "all_prices": [
-                "4,50 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/h7d/he7/10125381533726.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
             "title": "Κέρδος 10%",
             "price": "0,38 €",
             "all_prices": [
@@ -48,183 +39,183 @@
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
-            "title": "Μπριζόλα Χοιρινή Με Οστό Ελληνική Νωπή",
-            "price": "4,99€",
+            "title": "Nescafe Gold Καφές Στιγμιαίος 95γρ",
+            "price": "46,21€",
             "all_prices": [
-                "4.99€",
-                "4,99€"
+                "4.39€",
+                "46,21€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/565_3.jpg",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_544_847.webp",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Πανσέτα Χοιρινή Με Οστό Ελληνική Νωπή",
-            "price": "4,99€",
+            "title": "Nescafe Καφές Cappuccino Σε Φακελάκια 10τεμ",
+            "price": "15,71€",
             "all_prices": [
-                "4.99€",
-                "4,99€"
+                "2.20€",
+                "15,71€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/565_75.jpg",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/KKQNJVHOCJ20260819101434.webp",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Ellopia Ελαιόλαδο Έξτρα Παρθένο 3lt",
-            "price": "6,63€",
+            "title": "Τράχηλος Ελιά Βόειου Άνευ Οστού Γερμανίας",
+            "price": "12,79€",
             "all_prices": [
-                "19.90€",
-                "6,63€"
+                "12.79€",
+                "12,79€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/YVEVGJLZOR20260330085057.webp",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/565_41.jpg",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Κουνουπίδι Ελληνικό Α΄ Ποιότητα",
-            "price": "1,39€",
+            "title": "Σπάλα Βόειου Άνευ Οστού Γερμανίας",
+            "price": "12,79€",
             "all_prices": [
-                "1.39€",
-                "1,39€"
+                "12.79€",
+                "12,79€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/UMRPECDRKT20260203090127.webp",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_565_7.webp",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Αχλάδια Κρυστάλια Ελληνικά Α΄ Ποιότητα",
-            "price": "1,69€",
+            "title": "Νιτσιάκος Κοτόπουλο Ελληνικό Νωπό",
+            "price": "2,99€",
             "all_prices": [
-                "1.69€",
-                "1,69€"
+                "2.99€",
+                "2,99€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/566_166.jpg",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/565_230.jpg",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Φέτα ΠΟΠ Μυτιλήνης",
-            "price": "10,45€",
+            "title": "Πορτοκάλια Χυμού Ελληνικά Α΄ Ποιότητα Συσκευασία 2.5kg",
+            "price": "0,85€",
             "all_prices": [
-                "10.45€",
-                "10,45€"
+                "0.85€",
+                "0,85€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/UDXOEFVJOM20260827100119.webp",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/LFJDLRZUFI20251127085813.webp",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Activia Επιδόρπιο Γιαουρτιού Λευκό 165γρ",
-            "price": "6,48€",
+            "title": "Λωτοί Ελληνικοί Α΄ Ποιότητα",
+            "price": "1,29€",
             "all_prices": [
-                "1.07€",
-                "6,48€"
+                "1.29€",
+                "1,29€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/UNIUPAXMXB20260918093703.webp",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/VBKAPUANAA20251211080526.webp",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Όλυμπος Φυσικός Χυμός Πορτοκάλι 1lt",
-            "price": "2,54€",
+            "title": "Γραβιέρα Αγελάδος",
+            "price": "8,95€",
             "all_prices": [
-                "2.54€",
-                "2,54€"
+                "8.95€",
+                "8,95€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_568_249.webp",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/UDHLVEGIWQ20260824151504.webp",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Όλυμπος Φυσικός Χυμός Μήλο Πορτοκάλι Kαρότο 1lt",
-            "price": "2,42€",
+            "title": "Milner Τυρί",
+            "price": "7,99€",
             "all_prices": [
-                "2.42€",
-                "2,42€"
+                "7.99€",
+                "7,99€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_568_82.webp",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_568_510.webp",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Όλυμπος Τσάι Του Βουνού Ροδάκινο 500ml",
-            "price": "2,14€",
+            "title": "Νουνού Γιαούρτι Στραγγιστό 5% Λιπαρά 1kg",
+            "price": "3,53€",
             "all_prices": [
-                "1.07€",
-                "2,14€"
+                "3.53€",
+                "3,53€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_568_705.webp",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_568_3246.webp",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Λαζαρίδη Αρακάς 900γρ",
-            "price": "2,17€",
+            "title": "Νουνού Γιαούρτι Στραγγιστό 1,5% Λιπαρά 3x200γρ",
+            "price": "4,55€",
             "all_prices": [
-                "1.95€",
-                "2,17€"
+                "2.73€",
+                "4,55€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/573_925.jpg",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_568_3025.webp",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Rio Mare Τόνος Σε Νερό 3x80γρ",
-            "price": "18,92€",
+            "title": "Νουνού Γιαούρτι Στραγγιστό 1,5% Λιπαρά Χωρίς Λακτόζη 2x175γρ",
+            "price": "4,63€",
             "all_prices": [
-                "4.54€",
-                "18,92€"
+                "1.62€",
+                "4,63€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/FITDTIFENA20260918090825.webp",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_568_2425.webp",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "μόνo",
-            "price": "9,20€",
+            "title": "Μπάρμπα Στάθης Ας Μαγειρέψουμε Σπανακόρυζο 1kg",
+            "price": "4,23€",
             "all_prices": [
-                "3.22€",
-                "9,20€"
+                "4.23€",
+                "4,23€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/UFQLPCEUJD20260619091709.webp",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/EEUDQKQKGV20251211075556.webp",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Ωμέγα Ρυζoγκοφρέτα Με Ρεβίθι Χωρίς Γλουτένη 105γρ",
-            "price": "13,52€",
+            "title": "Μπάρμπα Στάθης Ας Μαγειρέψουμε Αρακάς Λαδερός 1kg",
+            "price": "4,06€",
             "all_prices": [
-                "1.42€",
-                "13,52€"
+                "4.06€",
+                "4,06€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/VGWOURHRHP20260422105621.webp",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/573_4.jpg",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Ωμέγα Ρυζoγκοφρέτα Με Φακή Χωρίς Γλουτένη 105γρ",
-            "price": "13,52€",
+            "title": "Μπάρμπα Στάθης 360° Plant Based Meal Φυτικός Γύρος Με Πατάτες Κλασικές 500γρ",
+            "price": "9,50€",
             "all_prices": [
-                "1.42€",
-                "13,52€"
+                "4.75€",
+                "9,50€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/RIYIRRCDZI20260422105742.webp",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_573_1001.webp",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Ωμέγα Special Ρύζι Καρολίνα 500γρ",
-            "price": "2,40€",
+            "title": "Μπάρμπα Στάθης Ρύζι Με Καλαμπόκι 600γρ",
+            "price": "4,62€",
             "all_prices": [
-                "1.20€",
-                "2,40€"
+                "2.77€",
+                "4,62€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/577_99.jpg",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/573_80.jpg",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Ωμέγα Special Ρύζι Μπονέτ 500γρ",
-            "price": "2,68€",
+            "title": "Παπαδοπούλου Μπισκότα Πτι Μπερ 3x225γρ",
+            "price": "3,16€",
             "all_prices": [
-                "1.34€",
-                "2,68€"
+                "2.13€",
+                "3,16€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/CXJYEOAPQV20260224150133.webp",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_571_1487.webp",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Σουρωτή Ανθρακούχο Νερό 6x330ml",
-            "price": "1,92€",
+            "title": "Παπαδοπούλου Μπισκότα Πτι Μπερ Χωρίς Ζάχαρη 225γρ",
+            "price": "4,84€",
             "all_prices": [
-                "3.81€",
-                "1,92€"
+                "1.09€",
+                "4,84€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/574_46.jpg",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/571_864.jpg",
             "supermarket": "Κρητικός"
         },
         {
@@ -435,6 +426,15 @@
             "supermarket": "My Market"
         },
         {
+            "title": "Χοιρινός Λαιμός Ολλανδίας Με Οστό Τιμή Κιλού",
+            "price": "4,45€",
+            "all_prices": [
+                "4,45€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/06_03_24/54431e5f-b4ba-49e6-9f07-0f0026602ab7_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
             "title": "My Soft Jumbo Χαρτοπετσέτες 100Φύλλα 0,175kg",
             "price": "4,29€",
             "all_prices": [
@@ -450,6 +450,15 @@
                 "4,00€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/07_07_21/d73dbbf6-e1c6-494b-98e7-5e082cf8c53c_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "Σπάλα Χοιρινή Ολλανδίας Νωπή Άνευ Οστού",
+            "price": "3,95€",
+            "all_prices": [
+                "3,95€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/a532aab7-9fb6-40d1-98b7-18e26495fe8d_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -503,21 +512,21 @@
             "supermarket": "My Market"
         },
         {
-            "title": "Άρτα Κοτόπουλο Ελληνικό Νωπό Xύμα",
-            "price": "2,69€",
-            "all_prices": [
-                "2,69€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/02_01_23/5bf6f041-a27d-477f-bfef-493d782c46cf_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
             "title": "Μήλα Ζαγοράς Πηλίου Π.Ο.Π. Ποιότητα Α΄ Τιμή Κιλού",
             "price": "2,35€",
             "all_prices": [
                 "2,35€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/05_09_22/ea2e333d-c257-4abb-8c6b-54faee4aa299_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "Άρτα Κοτόπουλο Ελληνικό Νωπό Xύμα",
+            "price": "2,59€",
+            "all_prices": [
+                "2,59€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/02_01_23/5bf6f041-a27d-477f-bfef-493d782c46cf_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -558,13 +567,12 @@
             "supermarket": "My Market"
         },
         {
-            "title": "Ελιά Βοείου Γερμανίας Νωπή Άνευ Οστού Τιμή Κιλού",
-            "price": "14,29€",
+            "title": "Ελιά Βοείου Ελληνική Νωπή Άνευ Οστού",
+            "price": "13,59€",
             "all_prices": [
-                "16,89€",
-                "14,29€"
+                "13,59€"
             ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/31d9a13e-846e-4b8e-8d90-736e7ac86ce6_E1.jpg",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/30eeb80f-8445-4f8b-8e8d-85ba8daec57f_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -577,12 +585,13 @@
             "supermarket": "My Market"
         },
         {
-            "title": "Ελιά Βοείου Ελληνική Νωπή Άνευ Οστού",
-            "price": "13,59€",
+            "title": "Ελιά Βοείου Γερμανίας Νωπή Άνευ Οστού Τιμή Κιλού",
+            "price": "14,29€",
             "all_prices": [
-                "13,59€"
+                "16,89€",
+                "14,29€"
             ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/30eeb80f-8445-4f8b-8e8d-85ba8daec57f_E1.jpg",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/31d9a13e-846e-4b8e-8d90-736e7ac86ce6_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -610,6 +619,16 @@
                 "5,83€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/11_06_21/fdbb5eee-4d1e-484d-9b57-bf9b281493ed_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "Το Χωρικό Φιλέτο Στήθος Κοτόπουλο Νωπό Χωρίς Κόκκαλο",
+            "price": "9,23€",
+            "all_prices": [
+                "10,25€",
+                "9,23€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/07_12_22/5e09db42-ba4a-433d-b480-bc5a8169bd4c_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -667,25 +686,22 @@
             "supermarket": "My Market"
         },
         {
-            "title": "Θράκης Γεύσεις Γαλοπούλα Καπνιστή Τοστ Τιμή Κιλού",
-            "price": "8,41€",
+            "title": "Το Χωρικό Μπούτι Κοτόπουλου Νωπό Τιμή Κιλού",
+            "price": "5,24€",
             "all_prices": [
-                "8,41€"
+                "5,82€",
+                "5,24€"
             ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/11_02_21/5fbd724f-6636-44d4-a0b5-78bccf5de449_E1.jpg",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/16_01_21/5a5f5567-9af4-42d7-9188-4dbf41b8ed76_E1.jpg",
             "supermarket": "My Market"
         },
         {
-            "title": "Λουμίδης Παπαγάλος Καφές Ελληνικός Παραδοσιακός 194gr",
-            "price": "3,09€",
+            "title": "Τρίπολη Βαρελίσιο Τυρί Προέλευσης Ελλάδας Τιμή Κιλού",
+            "price": "7,98€",
             "all_prices": [
-                "4,76€",
-                "24,54€",
-                "15,93€",
-                "4,76€",
-                "3,09€"
+                "7,98€"
             ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/06_03_23/2f0ca6c4-8d26-4cd7-9b41-ab6042ae9405_EH.jpg",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/13_03_24/89a763b8-7efa-4acc-996c-d2714d0766c4_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -704,38 +720,6 @@
                 "1,61€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/08_03_25/c1d133ba-2d7d-4b4e-a775-a374ba340320_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
-            "title": "Pummaro Χυμό Τομάτας Κλασσικός Συμπυκνωμένος 500gr",
-            "price": "1,62€",
-            "all_prices": [
-                "1,62€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/31_10_24/ca6a7288-84ce-4333-8482-cb71b7a6beeb_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
-            "title": "Alfa Τορτίγια Κλασσική 6τεμ 370gr",
-            "price": "4,62€",
-            "all_prices": [
-                "6,93€",
-                "6,24€",
-                "4,16€",
-                "6,93€",
-                "2,31€",
-                "4,62€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/30_05_22/4e90ecc2-ac63-4b0a-b012-36e3379efe3a_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
-            "title": "Τρίπολη Βαρελίσιο Τυρί Προέλευσης Ελλάδας Τιμή Κιλού",
-            "price": "7,98€",
-            "all_prices": [
-                "7,98€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/13_03_24/89a763b8-7efa-4acc-996c-d2714d0766c4_E1.jpg",
             "supermarket": "My Market"
         }
     ]
