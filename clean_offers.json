@@ -1,16 +1,7 @@
 {
-    "updated_at": "2026-12-03 10:02:18",
+    "updated_at": "2026-12-04 16:46:39",
     "total_offers": 77,
     "offers": [
-        {
-            "title": "Κέρδος 15%",
-            "price": "11,06 €",
-            "all_prices": [
-                "11,06 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h6e/hd9/10402909519902.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
         {
             "title": "Κέρδος 20%",
             "price": "6,03 €",
@@ -21,21 +12,39 @@
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
-            "title": "Κέρδος 35%",
-            "price": "4,50 €",
+            "title": "Κέρδος 15%",
+            "price": "11,06 €",
             "all_prices": [
-                "4,50 €"
+                "11,06 €"
             ],
-            "image": "https://static.ab.gr/medias/sys_master/h7d/he7/10125381533726.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "image": "https://static.ab.gr/medias/sys_master/products/h6e/hd9/10402909519902.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
-            "title": "Κέρδος 40%",
-            "price": "24,27 €",
+            "title": "ΑΒ ΒΙΟ Μανταρίνια Κλημεντίνες Βιολογικά Συσκευασμένα",
+            "price": "1,5 €",
             "all_prices": [
-                "24,27 €"
+                "1,5 €"
             ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h73/h2b/10583743954974.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "image": "https://static.ab.gr/medias/sys_master/products/h6b/h76/10425120653342.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "ΑΒ ΒΙΟ Χόρτα Παντζάρια Βιολογικής Γεωργίας Ελληνικά",
+            "price": "1,2 €",
+            "all_prices": [
+                "1,2 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/hfc/hec/10425208176670.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "ΑΒ ΒΙΟ Ντομάτες Βιολογικής Γεωργίας Ελληνικές",
+            "price": "1,2 €",
+            "all_prices": [
+                "1,2 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/h18/hca/10425139003422.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
@@ -45,15 +54,6 @@
                 "8,61 €"
             ],
             "image": "https://static.ab.gr/medias/sys_master/products/h47/h5f/10466264350750.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "ΠΙΝΔΟΣ Κοτόπουλο Ολόκληρο Ελεύθερης Βοσκής Νωπό Ελληνικό Έκπτωση 10%",
-            "price": "1,5 €",
-            "all_prices": [
-                "1,5 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h9a/h8c/10196464467998.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
@@ -453,21 +453,21 @@
             "supermarket": "My Market"
         },
         {
-            "title": "My Soft Jumbo Χαρτοπετσέτες 100Φύλλα 0,175kg",
-            "price": "4,29€",
-            "all_prices": [
-                "4,29€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/11_06_21/f9e7824e-789c-4405-9e66-022d4e6728b4_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
             "title": "Σπάλα Χοιρινή Ολλανδίας Νωπή Άνευ Οστού",
             "price": "3,95€",
             "all_prices": [
                 "3,95€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/a532aab7-9fb6-40d1-98b7-18e26495fe8d_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "My Soft Jumbo Χαρτοπετσέτες 100Φύλλα 0,175kg",
+            "price": "4,29€",
+            "all_prices": [
+                "4,29€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/11_06_21/f9e7824e-789c-4405-9e66-022d4e6728b4_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -645,6 +645,15 @@
             "supermarket": "My Market"
         },
         {
+            "title": "Τρίκκη Λευκό Τυρί Αγελαδινό Δοχείο Ελληνικό Tιμή Κιλού",
+            "price": "5,85€",
+            "all_prices": [
+                "5,85€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/c8e3967a-98ae-497b-a68b-563cf66fe2a7_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
             "title": "Κωστηλάτας Φυσικό Μεταλλικό Νερό 6x1,5lt",
             "price": "0,19€",
             "all_prices": [
@@ -720,15 +729,6 @@
                 "1,62€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/31_10_24/ca6a7288-84ce-4333-8482-cb71b7a6beeb_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
-            "title": "Παπαδοπούλου Ψωμί Τοστ Γεύση2 Σταρένιο 700gr",
-            "price": "2,24€",
-            "all_prices": [
-                "2,24€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/08_06_23/c7104265-12d5-462a-816d-6aa85b05a599_E1.jpg",
             "supermarket": "My Market"
         },
         {
