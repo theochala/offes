@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-04 16:46:39",
+    "updated_at": "2026-12-05 16:58:05",
     "total_offers": 77,
     "offers": [
         {
@@ -12,21 +12,30 @@
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
-            "title": "Κέρδος 15%",
-            "price": "11,06 €",
-            "all_prices": [
-                "11,06 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h6e/hd9/10402909519902.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
             "title": "ΑΒ ΒΙΟ Μανταρίνια Κλημεντίνες Βιολογικά Συσκευασμένα",
             "price": "1,5 €",
             "all_prices": [
                 "1,5 €"
             ],
             "image": "https://static.ab.gr/medias/sys_master/products/h6b/h76/10425120653342.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "ΑΒ ΒΙΟ Λάχανο Άσπρο Βιολογικής Γεωργίας Ελληνικό",
+            "price": "1,7 €",
+            "all_prices": [
+                "1,7 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/h3f/h2b/10425187762206.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "ΑΒ ΒΙΟ Κρεμμύδια Ξερά Βιολογικής Γεωργίας Ελληνικά",
+            "price": "1,5 €",
+            "all_prices": [
+                "1,5 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/hf0/h86/10425182519326.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
@@ -45,15 +54,6 @@
                 "1,2 €"
             ],
             "image": "https://static.ab.gr/medias/sys_master/products/h18/hca/10425139003422.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "Κέρδος 25%",
-            "price": "8,61 €",
-            "all_prices": [
-                "8,61 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h47/h5f/10466264350750.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
@@ -645,15 +645,6 @@
             "supermarket": "My Market"
         },
         {
-            "title": "Τρίκκη Λευκό Τυρί Αγελαδινό Δοχείο Ελληνικό Tιμή Κιλού",
-            "price": "5,85€",
-            "all_prices": [
-                "5,85€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/c8e3967a-98ae-497b-a68b-563cf66fe2a7_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
             "title": "Κωστηλάτας Φυσικό Μεταλλικό Νερό 6x1,5lt",
             "price": "0,19€",
             "all_prices": [
@@ -738,6 +729,15 @@
                 "12,98€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/12_04_24/1901775a-2d78-4cc1-8cf2-b88443965d26_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "Παπαδοπούλου Ψωμί Τοστ Γεύση2 Σταρένιο 700gr",
+            "price": "2,24€",
+            "all_prices": [
+                "2,24€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/08_06_23/c7104265-12d5-462a-816d-6aa85b05a599_E1.jpg",
             "supermarket": "My Market"
         }
     ]
