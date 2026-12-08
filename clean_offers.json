@@ -1,14 +1,14 @@
 {
-    "updated_at": "2026-12-07 21:37:03",
-    "total_offers": 76,
+    "updated_at": "2026-12-08 20:10:39",
+    "total_offers": 81,
     "offers": [
         {
             "title": "Κέρδος 20%",
-            "price": "9,35 €",
+            "price": "6,03 €",
             "all_prices": [
-                "9,35 €"
+                "6,03 €"
             ],
-            "image": "https://static.ab.gr/medias/sys_master/products/hb2/h4b/10509207273502.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "image": "https://static.ab.gr/medias/sys_master/products/h30/hd9/10509201637406.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
@@ -21,12 +21,30 @@
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
-            "title": "ΑΒ ΒΙΟ Χόρτα Παντζάρια Βιολογικής Γεωργίας Ελληνικά",
-            "price": "1,2 €",
+            "title": "ΑΒ ΒΙΟ Μανταρίνια Κλημεντίνες Βιολογικά Συσκευασμένα",
+            "price": "1,5 €",
             "all_prices": [
-                "1,2 €"
+                "1,5 €"
             ],
-            "image": "https://static.ab.gr/medias/sys_master/products/hfc/hec/10425208176670.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "image": "https://static.ab.gr/medias/sys_master/products/h6b/h76/10425120653342.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "ΑΒ ΒΙΟ Λάχανο Άσπρο Βιολογικής Γεωργίας Ελληνικό",
+            "price": "1,7 €",
+            "all_prices": [
+                "1,7 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/h3f/h2b/10425187762206.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "ΑΒ ΒΙΟ Πατάτες Βιολογικές Ελληνικές",
+            "price": "2,5 €",
+            "all_prices": [
+                "2,5 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/h6a/hc3/10425058656286.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
@@ -45,6 +63,33 @@
                 "1,2 €"
             ],
             "image": "https://static.ab.gr/medias/sys_master/products/h18/hca/10425139003422.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "ΑΒ ΒΙΟ Χόρτα Παντζάρια Βιολογικής Γεωργίας Ελληνικά",
+            "price": "1,2 €",
+            "all_prices": [
+                "1,2 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/hfc/hec/10425208176670.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "Κέρδος 40%",
+            "price": "24,27 €",
+            "all_prices": [
+                "24,27 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/h73/h2b/10583743954974.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "Κέρδος 25%",
+            "price": "8,61 €",
+            "all_prices": [
+                "8,61 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/h47/h5f/10466264350750.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
@@ -454,9 +499,9 @@
         },
         {
             "title": "Adoro Creamy Gouda Φρατζόλα Τιμή Κιλού",
-            "price": "7,48€",
+            "price": "7,41€",
             "all_prices": [
-                "7,48€"
+                "7,41€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/18_01_21/36f0c4b2-6a80-488d-aebf-28c72eebda57_E1.jpg",
             "supermarket": "My Market"
@@ -471,21 +516,21 @@
             "supermarket": "My Market"
         },
         {
-            "title": "Μήλα Σμίθ Ελληνικά Ποιότητα Α΄Τιμή Κιλού",
-            "price": "1,59€",
-            "all_prices": [
-                "1,59€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/09_04_21/aa8b659e-18f5-4261-baf3-4cfa66b579ba_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
             "title": "Μήλα Ζαγοράς Πηλίου Π.Ο.Π. Ποιότητα Α΄ Τιμή Κιλού",
             "price": "2,35€",
             "all_prices": [
                 "2,35€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/05_09_22/ea2e333d-c257-4abb-8c6b-54faee4aa299_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "Μήλα Σμίθ Ελληνικά Ποιότητα Α΄Τιμή Κιλού",
+            "price": "1,59€",
+            "all_prices": [
+                "1,59€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/09_04_21/aa8b659e-18f5-4261-baf3-4cfa66b579ba_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -498,15 +543,6 @@
             "supermarket": "My Market"
         },
         {
-            "title": "My Gusto Γάλα Υψηλής Θερμικής Επεξεργασίας 3,5% Λιπαρά 1lt",
-            "price": "1,00€",
-            "all_prices": [
-                "1,00€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/13_03_25/3bb1713d-340e-4200-88a2-dd103c276057_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
             "title": "Σπάλα Χοιρινή Ελληνική Νωπή Άνευ Οστού",
             "price": "5,39€",
             "all_prices": [
@@ -514,6 +550,15 @@
                 "5,39€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/5a5f4942-420f-445a-bef9-f7bc269ba9b6_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "My Gusto Γάλα Υψηλής Θερμικής Επεξεργασίας 3,5% Λιπαρά 1lt",
+            "price": "1,00€",
+            "all_prices": [
+                "1,00€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/13_03_25/3bb1713d-340e-4200-88a2-dd103c276057_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -664,21 +709,21 @@
             "supermarket": "My Market"
         },
         {
-            "title": "Θέρισο Φυσικό Μεταλλικό Νερό 12x500ml",
-            "price": "0,29€",
-            "all_prices": [
-                "0,29€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/14_05_25/d07b51ac-3404-4e7e-90aa-7cb1c45d3cf9_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
             "title": "Κάστανα Ελληνικά Ποιότητα Α Τιμή Κιλού",
             "price": "5,99€",
             "all_prices": [
                 "5,99€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/01_02_22/4d576f53-ab45-4384-bcd5-112f8035a70a_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "Θέρισο Φυσικό Μεταλλικό Νερό 12x500ml",
+            "price": "0,29€",
+            "all_prices": [
+                "0,29€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/14_05_25/d07b51ac-3404-4e7e-90aa-7cb1c45d3cf9_E1.jpg",
             "supermarket": "My Market"
         },
         {
