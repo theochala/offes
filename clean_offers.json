@@ -1,97 +1,7 @@
 {
-    "updated_at": "2026-12-08 20:10:39",
-    "total_offers": 81,
+    "updated_at": "2026-12-09 23:16:53",
+    "total_offers": 71,
     "offers": [
-        {
-            "title": "Κέρδος 20%",
-            "price": "6,03 €",
-            "all_prices": [
-                "6,03 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h30/hd9/10509201637406.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "Κέρδος 15%",
-            "price": "11,06 €",
-            "all_prices": [
-                "11,06 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h6e/hd9/10402909519902.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "ΑΒ ΒΙΟ Μανταρίνια Κλημεντίνες Βιολογικά Συσκευασμένα",
-            "price": "1,5 €",
-            "all_prices": [
-                "1,5 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h6b/h76/10425120653342.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "ΑΒ ΒΙΟ Λάχανο Άσπρο Βιολογικής Γεωργίας Ελληνικό",
-            "price": "1,7 €",
-            "all_prices": [
-                "1,7 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h3f/h2b/10425187762206.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "ΑΒ ΒΙΟ Πατάτες Βιολογικές Ελληνικές",
-            "price": "2,5 €",
-            "all_prices": [
-                "2,5 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h6a/hc3/10425058656286.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "ΑΒ ΒΙΟ Κρεμμύδια Ξερά Βιολογικής Γεωργίας Ελληνικά",
-            "price": "1,5 €",
-            "all_prices": [
-                "1,5 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/hf0/h86/10425182519326.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "ΑΒ ΒΙΟ Ντομάτες Βιολογικής Γεωργίας Ελληνικές",
-            "price": "1,2 €",
-            "all_prices": [
-                "1,2 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h18/hca/10425139003422.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "ΑΒ ΒΙΟ Χόρτα Παντζάρια Βιολογικής Γεωργίας Ελληνικά",
-            "price": "1,2 €",
-            "all_prices": [
-                "1,2 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/hfc/hec/10425208176670.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "Κέρδος 40%",
-            "price": "24,27 €",
-            "all_prices": [
-                "24,27 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h73/h2b/10583743954974.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "Κέρδος 25%",
-            "price": "8,61 €",
-            "all_prices": [
-                "8,61 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h47/h5f/10466264350750.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
         {
             "title": "Λουμίδης Παπαγάλος Καφές Ελληνικός Παραδοσιακός 194γρ",
             "price": "15,93€",
@@ -273,183 +183,183 @@
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Septona Calm N' Care Μωρομάντηλα Χαμομήλι 3x80τεμ",
-            "price": "0,011€",
+            "title": "Babylino Sensitive Πάνες Nο6 (13 18kg.) Economy 38τεμ",
+            "price": "0,289€",
             "all_prices": [
-                "2.69€",
-                "0,011€"
+                "10.98€",
+                "0,289€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_545_1021.webp",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/545_763.jpg",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Colgate Max White Οδοντόκρεμα 75ml",
-            "price": "19,73€",
+            "title": "Babycare Sensitive Plus Μωρομάντηλα 3x54τεμ",
+            "price": "0,016€",
             "all_prices": [
-                "1.48€",
-                "19,73€"
+                "2.64€",
+                "0,016€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_570_1438.webp",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_545_1038.webp",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Colgate Sensation White Οδοντόκρεμα 75ml",
-            "price": "23,33€",
-            "all_prices": [
-                "1.75€",
-                "23,33€"
-            ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_570_1437.webp",
-            "supermarket": "Κρητικός"
-        },
-        {
-            "title": "Sanex Zero% Αποσμητικό Roll On Extra Control 50ml",
-            "price": "56,80€",
-            "all_prices": [
-                "2.84€",
-                "56,80€"
-            ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/570_1636.jpg",
-            "supermarket": "Κρητικός"
-        },
-        {
-            "title": "Dove Αποσμητικό Σπρέι Original 150ml",
-            "price": "19,27€",
-            "all_prices": [
-                "2.89€",
-                "19,27€"
-            ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/WPADDIOYFG20260206142715.webp",
-            "supermarket": "Κρητικός"
-        },
-        {
-            "title": "Pantene Pro V Σαμπουάν Αναδόμηση & Προστασία 400ml",
-            "price": "8,73€",
-            "all_prices": [
-                "3.49€",
-                "8,73€"
-            ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/FICGLHHJVH20260211132922.webp",
-            "supermarket": "Κρητικός"
-        },
-        {
-            "title": "Pantene Pro V Conditioner Αναδόμηση & Προστασία 230ml",
-            "price": "15,17€",
-            "all_prices": [
-                "3.49€",
-                "15,17€"
-            ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/OYBDBGMTZN20260211122013.webp",
-            "supermarket": "Κρητικός"
-        },
-        {
-            "title": "Lux Αφρόλουτρο Magical Orchid 600ml",
-            "price": "4,83€",
-            "all_prices": [
-                "2.90€",
-                "4,83€"
-            ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/JMCTXPPAAP20251204100741.webp",
-            "supermarket": "Κρητικός"
-        },
-        {
-            "title": "Dettol Πολυκαθαριστικό Απολυμαντικό Σπρέι Υγιεινή & Ασφάλεια 500ml",
-            "price": "5,44€",
-            "all_prices": [
-                "2.72€",
-                "5,44€"
-            ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_572_506.webp",
-            "supermarket": "Κρητικός"
-        },
-        {
-            "title": "Dettol Πολυκαθαριστικό Αντιβακτηριδιακό Σπρέι Γενικής Χρήσης Πράσινο Μήλο 500ml",
-            "price": "4,10€",
-            "all_prices": [
-                "2.05€",
-                "4,10€"
-            ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/IWWATDOBNC20261106142615.webp",
-            "supermarket": "Κρητικός"
-        },
-        {
-            "title": "Dettol Κρεμοσάπουνο Relax Ανταλλακτικό 750ml",
-            "price": "3,31€",
+            "title": "Every Day Hyperdry Σερβιέτες Normal Ultra Plus Economy 18τεμ",
+            "price": "0,138€",
             "all_prices": [
                 "2.48€",
-                "3,31€"
+                "0,138€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/TVMTYMXIQJ20250901134854.webp",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/UZIWWRPTIF20260618122117.webp",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Palmolive Original Υγρό Απορρυπαντικό Πιάτων 500ml",
-            "price": "2,42€",
+            "title": "Every Day Hyperdry Σερβιέτες Super Ultra Plus Economy 18τεμ",
+            "price": "0,138€",
             "all_prices": [
-                "1.21€",
-                "2,42€"
+                "2.48€",
+                "0,138€"
+            ],
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_576_22.webp",
+            "supermarket": "Κρητικός"
+        },
+        {
+            "title": "Every Day Hyperdry Σερβιέτες Maxi Night Ultra Plus Economy 18τεμ",
+            "price": "0,138€",
+            "all_prices": [
+                "2.48€",
+                "0,138€"
+            ],
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_576_125.webp",
+            "supermarket": "Κρητικός"
+        },
+        {
+            "title": "Every Day Sensitive Σερβιέτες Super Ultra Plus Economy 18τεμ",
+            "price": "0,166€",
+            "all_prices": [
+                "2.98€",
+                "0,166€"
+            ],
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/WQZXSTQTAH20260618125836.webp",
+            "supermarket": "Κρητικός"
+        },
+        {
+            "title": "Borotalco Αποσμητικό Σπρέι Soft 150ml",
+            "price": "19,47€",
+            "all_prices": [
+                "2.92€",
+                "19,47€"
+            ],
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/XTLRNIHXSM20260917141114.webp",
+            "supermarket": "Κρητικός"
+        },
+        {
+            "title": "Borotalco Αποσμητικό Roll On Original 50ml",
+            "price": "58,40€",
+            "all_prices": [
+                "2.92€",
+                "58,40€"
+            ],
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/ORYPBPVNZT20260917141200.webp",
+            "supermarket": "Κρητικός"
+        },
+        {
+            "title": "Pom Pon Μαντηλάκια Ντεμακιγιάζ 2x20τεμ",
+            "price": "0,082€",
+            "all_prices": [
+                "3.27€",
+                "0,082€"
+            ],
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/ASQAYPXPAZ20260806141243.webp",
+            "supermarket": "Κρητικός"
+        },
+        {
+            "title": "Wet Hankies Υγρά Μαντηλάκια Αντιβακτηριδιακά Πράσινο Μήλο 4x15τεμ",
+            "price": "0,023€",
+            "all_prices": [
+                "1.36€",
+                "0,023€"
+            ],
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/CMIEWNIULL20260629100935.webp",
+            "supermarket": "Κρητικός"
+        },
+        {
+            "title": "Endless Χαρτί Υγείας Goodmood 3Φύλλων 8τεμ. 680γρ",
+            "price": "4,85€",
+            "all_prices": [
+                "3.30€",
+                "4,85€"
+            ],
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/FGJEHMSIAM20261207153804.webp",
+            "supermarket": "Κρητικός"
+        },
+        {
+            "title": "Fairy MaxPower Υγρό Απορρυπαντικό Πιάτων 660ml",
+            "price": "3,76€",
+            "all_prices": [
+                "2.48€",
+                "3,76€"
+            ],
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/WXWZJZKBUJ20250918094154.webp",
+            "supermarket": "Κρητικός"
+        },
+        {
+            "title": "Fairy MaxPower Υγρό Απορρυπαντικό Πιάτων Λεμόνι 660ml",
+            "price": "3,76€",
+            "all_prices": [
+                "2.48€",
+                "3,76€"
+            ],
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/VCAXCVHUZF20250918100258.webp",
+            "supermarket": "Κρητικός"
+        },
+        {
+            "title": "Revan Αλουμινόχαρτο Silver 30m.x29cm",
+            "price": "0,38€",
+            "all_prices": [
+                "3.42€",
+                "0,38€"
+            ],
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_727_4440.webp",
+            "supermarket": "Κρητικός"
+        },
+        {
+            "title": "Cajoline Συμπυκνωμένο Μαλακτικό Ρούχων Gold 52mez. 1,096lt",
+            "price": "0,065€",
+            "all_prices": [
+                "3.39€",
+                "0,065€"
+            ],
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/PromoOffers_572_2339.webp",
+            "supermarket": "Κρητικός"
+        },
+        {
+            "title": "Endless Goodmood Συμπυκνωμένο Μαλακτικό Ρούχων Dream Ανταλλακτικό 45mez. 1lt",
+            "price": "0,073€",
+            "all_prices": [
+                "3.30€",
+                "0,073€"
+            ],
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/ISAVRHSUBB20261207081913.webp",
+            "supermarket": "Κρητικός"
+        },
+        {
+            "title": "Dixan Υγρό Απορρυπαντικό Πλυντηρίου Ρούχων Expert Freshness 44mez. 1,980lt",
+            "price": "0,165€",
+            "all_prices": [
+                "7.26€",
+                "0,165€"
             ],
             "image": "https://www.masoutis.gr/assets/img/categories/reduce2026.png",
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Ajax Καθαριστικό Επιφανειών WC Expert 500ml",
-            "price": "3,94€",
+            "title": "Dixan Απορρυπαντικό Πλυντηρίου Ρούχων Σκόνη Φρεσκάδα Ωκεανού 44mez. 2,2kg",
+            "price": "0,166€",
             "all_prices": [
-                "1.97€",
-                "3,94€"
+                "7.32€",
+                "0,166€"
             ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/ZLHYPJWRJX20261001144438.webp",
-            "supermarket": "Κρητικός"
-        },
-        {
-            "title": "Ajax Υγρό Καθαριστικό Λουλούδια Της Λίμνης 1lt",
-            "price": "1,97€",
-            "all_prices": [
-                "1.97€",
-                "1,97€"
-            ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/LFWSAEQMLC20260930151328.webp",
-            "supermarket": "Κρητικός"
-        },
-        {
-            "title": "Soupline Συμπυκνωμένο Μαλακτικό Ρούχων Musk Elegance 78mez. 1,638lt",
-            "price": "0,062€",
-            "all_prices": [
-                "4.82€",
-                "0,062€"
-            ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/PCOLXMQGAP20260922102408.webp",
-            "supermarket": "Κρητικός"
-        },
-        {
-            "title": "Soupline Infinite Συμπυκνωμένο Μαλακτικό Ρούχων Floral Fusion 52mez. 730ml",
-            "price": "0,072€",
-            "all_prices": [
-                "3.74€",
-                "0,072€"
-            ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/IJEFOWZZIC20250908143215.webp",
-            "supermarket": "Κρητικός"
-        },
-        {
-            "title": "Ariel Big One Pods Απορρυπαντικό Πλυντηρίου Ρούχων Alpine 29τεμ",
-            "price": "0,413€",
-            "all_prices": [
-                "11.99€",
-                "0,413€"
-            ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/ROFQGJJTZF20260414134359.webp",
-            "supermarket": "Κρητικός"
-        },
-        {
-            "title": "Ariel Υγρό Απορρυπαντικό Πλυντηρίου Ρούχων Alpine 60mez. 2,7lt",
-            "price": "0,200€",
-            "all_prices": [
-                "11.99€",
-                "0,200€"
-            ],
-            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/WEEUKQSJIS20260414154246.webp",
+            "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/NBAFMYIOLT20260415142316.webp",
             "supermarket": "Κρητικός"
         },
         {
@@ -490,9 +400,9 @@
         },
         {
             "title": "My Soft Jumbo Ρολό Κουζίνας 600gr",
-            "price": "3,75€",
+            "price": "4,00€",
             "all_prices": [
-                "3,75€"
+                "4,00€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/07_07_21/d73dbbf6-e1c6-494b-98e7-5e082cf8c53c_E1.jpg",
             "supermarket": "My Market"
@@ -534,15 +444,6 @@
             "supermarket": "My Market"
         },
         {
-            "title": "Άρτα Κοτόπουλο Ελληνικό Νωπό Xύμα",
-            "price": "2,59€",
-            "all_prices": [
-                "2,59€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/02_01_23/5bf6f041-a27d-477f-bfef-493d782c46cf_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
             "title": "Σπάλα Χοιρινή Ελληνική Νωπή Άνευ Οστού",
             "price": "5,39€",
             "all_prices": [
@@ -580,12 +481,13 @@
             "supermarket": "My Market"
         },
         {
-            "title": "My Soft Jumbo Ρολό Κουζίνας 1kg",
-            "price": "3,05€",
+            "title": "Ελιά Βοείου Γερμανίας Νωπή Άνευ Οστού Τιμή Κιλού",
+            "price": "14,29€",
             "all_prices": [
-                "3,05€"
+                "16,89€",
+                "14,29€"
             ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/14_12_20/524cdba9-c4b4-462f-b2a1-cf2839e646a5_E1.jpg",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/31d9a13e-846e-4b8e-8d90-736e7ac86ce6_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -595,16 +497,6 @@
                 "9,65€"
             ],
             "image": "https://cdn.mymarket.gr/images/kerdizw-kathimerina.png",
-            "supermarket": "My Market"
-        },
-        {
-            "title": "Ελιά Βοείου Γερμανίας Νωπή Άνευ Οστού Τιμή Κιλού",
-            "price": "14,29€",
-            "all_prices": [
-                "16,89€",
-                "14,29€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/31d9a13e-846e-4b8e-8d90-736e7ac86ce6_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -690,6 +582,15 @@
             "supermarket": "My Market"
         },
         {
+            "title": "Τρίκκη Λευκό Τυρί Αγελαδινό Δοχείο Ελληνικό Tιμή Κιλού",
+            "price": "5,85€",
+            "all_prices": [
+                "5,85€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/c8e3967a-98ae-497b-a68b-563cf66fe2a7_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
             "title": "Το Χωρικό Μπούτι Κοτόπουλου Νωπό Τιμή Κιλού",
             "price": "5,24€",
             "all_prices": [
@@ -701,9 +602,9 @@
         },
         {
             "title": "Τρίπολη Βαρελίσιο Τυρί Προέλευσης Ελλάδας Τιμή Κιλού",
-            "price": "7,98€",
+            "price": "7,90€",
             "all_prices": [
-                "7,98€"
+                "7,90€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/13_03_24/89a763b8-7efa-4acc-996c-d2714d0766c4_E1.jpg",
             "supermarket": "My Market"
@@ -732,7 +633,7 @@
             "all_prices": [
                 "1,62€"
             ],
-            "image": "https://cdn.mymarket.gr/images/kerdizw-kathimerina.png",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/31_10_24/ca6a7288-84ce-4333-8482-cb71b7a6beeb_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -741,7 +642,7 @@
             "all_prices": [
                 "1,61€"
             ],
-            "image": "https://cdn.mymarket.gr/images/kerdizw-kathimerina.png",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/08_03_25/c1d133ba-2d7d-4b4e-a775-a374ba340320_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -774,6 +675,20 @@
                 "2,24€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/08_06_23/c7104265-12d5-462a-816d-6aa85b05a599_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "Ξυνό Ανθρακούχο Νερό 250ml",
+            "price": "0,82€",
+            "all_prices": [
+                "0,92€",
+                "0.10€",
+                "3,68€",
+                "3,28€",
+                "0,92€",
+                "0,82€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/19_05_21/81a5e64b-7eaf-41a6-9a5e-b97a6912117e_E1.jpg",
             "supermarket": "My Market"
         }
     ]
