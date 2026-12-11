@@ -1,7 +1,43 @@
 {
-    "updated_at": "2026-12-09 23:16:53",
-    "total_offers": 71,
+    "updated_at": "2026-12-11 01:20:55",
+    "total_offers": 75,
     "offers": [
+        {
+            "title": "Κέρδος 20%",
+            "price": "9,35 €",
+            "all_prices": [
+                "9,35 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/hb2/h4b/10509207273502.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "ΑΒ ΒΙΟ Κρεμμύδια Ξερά Βιολογικής Γεωργίας Ελληνικά",
+            "price": "1,5 €",
+            "all_prices": [
+                "1,5 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/hf0/h86/10425182519326.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "ΑΒ ΒΙΟ Ντομάτες Βιολογικής Γεωργίας Ελληνικές",
+            "price": "1,2 €",
+            "all_prices": [
+                "1,2 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/h18/hca/10425139003422.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "Κέρδος 15%",
+            "price": "11,06 €",
+            "all_prices": [
+                "11,06 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/h6e/hd9/10402909519902.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
         {
             "title": "Λουμίδης Παπαγάλος Καφές Ελληνικός Παραδοσιακός 194γρ",
             "price": "15,93€",
@@ -528,21 +564,21 @@
             "supermarket": "My Market"
         },
         {
-            "title": "BabyCare 99% Water Μωρομάντηλα Triple Pack 3x72τεμ",
-            "price": "0,01€",
-            "all_prices": [
-                "0,01€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/19_11_25/60551a5f-a282-4a5e-b34f-807b76260ba5_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
             "title": "Kerrygold Regato Ιρλανδίας Τιμή Κιλού",
             "price": "11,61€",
             "all_prices": [
                 "11,61€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/21_10_24/345f06c8-55d4-4ed1-b263-a8a72f6b694a_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "BabyCare 99% Water Μωρομάντηλα Triple Pack 3x72τεμ",
+            "price": "0,01€",
+            "all_prices": [
+                "0,01€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/19_11_25/60551a5f-a282-4a5e-b34f-807b76260ba5_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -555,21 +591,21 @@
             "supermarket": "My Market"
         },
         {
-            "title": "Babycare Χαμομήλι Μωρομάντηλα Triple Pack 3x72τεμ",
-            "price": "0,01€",
-            "all_prices": [
-                "0,01€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/07_04_25/a345c0ed-9880-45aa-805c-9e203002c73a_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
             "title": "Ήπειρος Ελαφρύ Δοχείο Τιμή Κιλού",
             "price": "10,49€",
             "all_prices": [
                 "10,49€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/21_05_24/8c1f5fef-fc54-45e4-89a2-cd37559a8893_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "Babycare Χαμομήλι Μωρομάντηλα Triple Pack 3x72τεμ",
+            "price": "0,01€",
+            "all_prices": [
+                "0,01€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/07_04_25/a345c0ed-9880-45aa-805c-9e203002c73a_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -591,6 +627,15 @@
             "supermarket": "My Market"
         },
         {
+            "title": "Τρίπολη Βαρελίσιο Τυρί Προέλευσης Ελλάδας Τιμή Κιλού",
+            "price": "7,90€",
+            "all_prices": [
+                "7,90€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/13_03_24/89a763b8-7efa-4acc-996c-d2714d0766c4_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
             "title": "Το Χωρικό Μπούτι Κοτόπουλου Νωπό Τιμή Κιλού",
             "price": "5,24€",
             "all_prices": [
@@ -598,15 +643,6 @@
                 "5,24€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/16_01_21/5a5f5567-9af4-42d7-9188-4dbf41b8ed76_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
-            "title": "Τρίπολη Βαρελίσιο Τυρί Προέλευσης Ελλάδας Τιμή Κιλού",
-            "price": "7,90€",
-            "all_prices": [
-                "7,90€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/13_03_24/89a763b8-7efa-4acc-996c-d2714d0766c4_E1.jpg",
             "supermarket": "My Market"
         },
         {
