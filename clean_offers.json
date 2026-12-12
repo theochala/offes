@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-12 01:21:10",
-    "total_offers": 77,
+    "updated_at": "2026-12-12 23:54:15",
+    "total_offers": 79,
     "offers": [
         {
             "title": "Κέρδος 20%",
@@ -54,6 +54,24 @@
                 "1,5 €"
             ],
             "image": "https://static.ab.gr/medias/sys_master/products/hf0/h86/10425182519326.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "Κέρδος 15%",
+            "price": "11,06 €",
+            "all_prices": [
+                "11,06 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/h6e/hd9/10402909519902.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "ΑΒ ΒΙΟ Ντομάτες Βιολογικής Γεωργίας Ελληνικές",
+            "price": "1,2 €",
+            "all_prices": [
+                "1,2 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/h18/hca/10425139003422.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
@@ -636,15 +654,6 @@
             "supermarket": "My Market"
         },
         {
-            "title": "Τρίκκη Λευκό Τυρί Αγελαδινό Δοχείο Ελληνικό Tιμή Κιλού",
-            "price": "5,85€",
-            "all_prices": [
-                "5,85€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/c8e3967a-98ae-497b-a68b-563cf66fe2a7_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
             "title": "Τρίπολη Βαρελίσιο Τυρί Προέλευσης Ελλάδας Τιμή Κιλού",
             "price": "7,90€",
             "all_prices": [
@@ -743,6 +752,19 @@
                 "0,82€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/19_05_21/81a5e64b-7eaf-41a6-9a5e-b97a6912117e_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "Χρυσά Αυγά Φρέσκα 10άδα",
+            "price": "3,09€",
+            "all_prices": [
+                "3,86€",
+                "0,39€",
+                "0,31€",
+                "3,86€",
+                "3,09€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/11_07_23/7422d4d1-7eb5-4456-839f-bde60d24c8a4_E1.jpg",
             "supermarket": "My Market"
         }
     ]
