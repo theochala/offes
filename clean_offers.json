@@ -1,79 +1,7 @@
 {
-    "updated_at": "2026-12-12 23:54:15",
-    "total_offers": 79,
+    "updated_at": "2026-12-13 23:39:10",
+    "total_offers": 71,
     "offers": [
-        {
-            "title": "Κέρδος 20%",
-            "price": "9,35 €",
-            "all_prices": [
-                "9,35 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/hb2/h4b/10509207273502.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "ΑΒ ΒΙΟ Μανταρίνια Κλημεντίνες Βιολογικά Συσκευασμένα",
-            "price": "1,5 €",
-            "all_prices": [
-                "1,5 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h6b/h76/10425120653342.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "ΑΒ ΒΙΟ Λάχανο Άσπρο Βιολογικής Γεωργίας Ελληνικό",
-            "price": "1,7 €",
-            "all_prices": [
-                "1,7 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h3f/h2b/10425187762206.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "ΑΒ ΒΙΟ Χόρτα Παντζάρια Βιολογικής Γεωργίας Ελληνικά",
-            "price": "1,2 €",
-            "all_prices": [
-                "1,2 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/hfc/hec/10425208176670.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "ΑΒ ΒΙΟ Πατάτες Βιολογικές Ελληνικές",
-            "price": "2,5 €",
-            "all_prices": [
-                "2,5 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h6a/hc3/10425058656286.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "ΑΒ ΒΙΟ Κρεμμύδια Ξερά Βιολογικής Γεωργίας Ελληνικά",
-            "price": "1,5 €",
-            "all_prices": [
-                "1,5 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/hf0/h86/10425182519326.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "Κέρδος 15%",
-            "price": "11,06 €",
-            "all_prices": [
-                "11,06 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h6e/hd9/10402909519902.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "ΑΒ ΒΙΟ Ντομάτες Βιολογικής Γεωργίας Ελληνικές",
-            "price": "1,2 €",
-            "all_prices": [
-                "1,2 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h18/hca/10425139003422.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
         {
             "title": "Λουμίδης Παπαγάλος Καφές Ελληνικός Παραδοσιακός 194γρ",
             "price": "15,93€",
@@ -256,10 +184,10 @@
         },
         {
             "title": "Babylino Sensitive Πάνες Nο6 (13 18kg.) Economy 38τεμ",
-            "price": "0,229€",
+            "price": "0,289€",
             "all_prices": [
-                "8.69€",
-                "0,229€"
+                "10.98€",
+                "0,289€"
             ],
             "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportPromoOffers/545_763.jpg",
             "supermarket": "Κρητικός"
@@ -435,19 +363,10 @@
             "supermarket": "Κρητικός"
         },
         {
-            "title": "Μανταρίνια Κλημεντίνες Ελληνικά Ποιότητα Α΄Τιμή Κιλού",
-            "price": "1,49€",
-            "all_prices": [
-                "1,49€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/09_04_21/5db79b68-ec51-42e3-a2b3-40ccd1a14e0c_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
             "title": "My Soft Lux Χαρτί Υγείας 3φυλλο 10αρι 1,200kg",
-            "price": "3,25€",
+            "price": "3,17€",
             "all_prices": [
-                "3,25€"
+                "3,17€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/07_07_21/4ce84040-f98c-45d3-aeb2-d4ee13b1f623_E1.jpg",
             "supermarket": "My Market"
@@ -462,12 +381,22 @@
             "supermarket": "My Market"
         },
         {
-            "title": "My Soft Jumbo Χαρτοπετσέτες 100Φύλλα 0,175kg",
-            "price": "4,29€",
+            "title": "Χοιρινός Λαιμός Ολλανδίας Με Οστό Τιμή Κιλού",
+            "price": "5,15€",
             "all_prices": [
-                "4,29€"
+                "7,19€",
+                "5,15€"
             ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/11_06_21/f9e7824e-789c-4405-9e66-022d4e6728b4_E1.jpg",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/06_03_24/54431e5f-b4ba-49e6-9f07-0f0026602ab7_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "Γλυκοπατάτες Κόκκινες Ελληνικές Ποιότητα Α΄ Τιμή Κιλού",
+            "price": "1,69€",
+            "all_prices": [
+                "1,69€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/09_04_21/3dc7a112-b351-4cd3-9d03-ae5960217357_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -481,48 +410,20 @@
         },
         {
             "title": "Adoro Creamy Gouda Φρατζόλα Τιμή Κιλού",
-            "price": "7,41€",
+            "price": "6,98€",
             "all_prices": [
-                "7,41€"
+                "6,98€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/18_01_21/36f0c4b2-6a80-488d-aebf-28c72eebda57_E1.jpg",
             "supermarket": "My Market"
         },
         {
-            "title": "Μήλα Ζαγοράς Πηλίου Π.Ο.Π. Ποιότητα Α΄ Τιμή Κιλού",
-            "price": "2,35€",
-            "all_prices": [
-                "2,35€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/05_09_22/ea2e333d-c257-4abb-8c6b-54faee4aa299_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
             "title": "ΝΟΥΝΟΥ Τυρί Gouda Ολλανδίας Φραντζόλα Τιμή Κιλού",
-            "price": "7,29€",
+            "price": "11,17€",
             "all_prices": [
-                "7,29€"
+                "11,17€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/10_03_26/ccfddd86-70ec-420a-bcd4-9cc842f669ab_EH.jpg",
-            "supermarket": "My Market"
-        },
-        {
-            "title": "Μήλα Σμίθ Ελληνικά Ποιότητα Α΄Τιμή Κιλού",
-            "price": "1,59€",
-            "all_prices": [
-                "1,59€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/09_04_21/aa8b659e-18f5-4261-baf3-4cfa66b579ba_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
-            "title": "Σπάλα Χοιρινή Ελληνική Νωπή Άνευ Οστού",
-            "price": "5,39€",
-            "all_prices": [
-                "7,55€",
-                "5,39€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/5a5f4942-420f-445a-bef9-f7bc269ba9b6_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -535,6 +436,15 @@
             "supermarket": "My Market"
         },
         {
+            "title": "Coca Cola Zero 2x1,5lt",
+            "price": "1,13€",
+            "all_prices": [
+                "1,13€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/17_09_26/c27c6f8c-c6e7-4a9c-a5b9-86f8e375c96f_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
             "title": "My Gusto Γάλα Υψηλής Θερμικής Επεξεργασίας 1,5% Λιπαρά 1Lt",
             "price": "1,00€",
             "all_prices": [
@@ -544,40 +454,48 @@
             "supermarket": "My Market"
         },
         {
-            "title": "Λεμόνια Ελληνικά Τιμή Κιλού",
-            "price": "1,49€",
+            "title": "My Soft Jumbo Ρολό Κουζίνας 1kg",
+            "price": "3,05€",
             "all_prices": [
-                "1,49€"
+                "3,05€"
             ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/09_04_21/47bbdafd-c34e-4fb4-8217-0a593869a0be_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
-            "title": "Ελιά Βοείου Γερμανίας Νωπή Άνευ Οστού Τιμή Κιλού",
-            "price": "14,29€",
-            "all_prices": [
-                "16,89€",
-                "14,29€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/31d9a13e-846e-4b8e-8d90-736e7ac86ce6_E1.jpg",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/14_12_20/524cdba9-c4b4-462f-b2a1-cf2839e646a5_E1.jpg",
             "supermarket": "My Market"
         },
         {
             "title": "Ήπειρος Μαλακή Ημιδοχείο Τιμή Κιλού",
-            "price": "9,65€",
+            "price": "9,94€",
             "all_prices": [
-                "9,65€"
+                "9,94€"
             ],
-            "image": "https://cdn.mymarket.gr/images/kerdizw-kathimerina.png",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/14_03_23/1ee68b82-3900-48fb-964c-90fa84f9016d_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "Αβοκάντο Ωριμασμένο Εισαγωγής Τιμή Κιλού",
+            "price": "6,99€",
+            "all_prices": [
+                "6,99€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/09_04_21/44b6a27c-682d-4674-b96a-f7d30911e634_E1.jpg",
             "supermarket": "My Market"
         },
         {
             "title": "Melissa Σπαγγέτι Νο 6 500gr",
-            "price": "1,50€",
+            "price": "1,44€",
             "all_prices": [
-                "1,50€"
+                "1,44€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/10_12_24/1738cd56-b586-4bea-ab55-73b75f1dfa3e_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "Milner Τυρί Ολλανδίας Φρατζόλα Προέλευση Ε.Ε. Τιμή Κιλού",
+            "price": "10,80€",
+            "all_prices": [
+                "10,80€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/10_03_26/a0d384c9-746a-47df-b1c9-1e5d410367e6_EH.jpg",
             "supermarket": "My Market"
         },
         {
@@ -587,6 +505,26 @@
                 "5,83€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/11_06_21/fdbb5eee-4d1e-484d-9b57-bf9b281493ed_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "Το Χωρικό Φιλέτο Στήθος Κοτόπουλο Νωπό Χωρίς Κόκκαλο",
+            "price": "8,20€",
+            "all_prices": [
+                "10,25€",
+                "8,20€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/07_12_22/5e09db42-ba4a-433d-b480-bc5a8169bd4c_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "Μπούτι Χοιρινό Ολλανδίας Νωπό Άνευ Οστού Άνευ Δέρμα",
+            "price": "5,25€",
+            "all_prices": [
+                "7,59€",
+                "5,25€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/85a091df-ff56-42fe-bef3-33bb47aaf683_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -608,25 +546,6 @@
             "supermarket": "My Market"
         },
         {
-            "title": "Το Χωρικό Φιλέτο Στήθος Κοτόπουλο Νωπό Χωρίς Κόκκαλο",
-            "price": "9,23€",
-            "all_prices": [
-                "10,25€",
-                "9,23€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/07_12_22/5e09db42-ba4a-433d-b480-bc5a8169bd4c_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
-            "title": "Milner Τυρί Ολλανδίας Φρατζόλα Προέλευση Ε.Ε. Τιμή Κιλού",
-            "price": "10,80€",
-            "all_prices": [
-                "10,80€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/10_03_26/a0d384c9-746a-47df-b1c9-1e5d410367e6_EH.jpg",
-            "supermarket": "My Market"
-        },
-        {
             "title": "Babycare Χαμομήλι Μωρομάντηλα Triple Pack 3x72τεμ",
             "price": "0,01€",
             "all_prices": [
@@ -645,6 +564,24 @@
             "supermarket": "My Market"
         },
         {
+            "title": "My Kouzina Αυγά 15τεμ 53 63gr Medium",
+            "price": "0,21€",
+            "all_prices": [
+                "0,21€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/15_04_24/80c2000f-5b3b-4c8a-a4b1-b4805063f07c_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "Τρίπολη Βαρελίσιο Τυρί Προέλευσης Ελλάδας Τιμή Κιλού",
+            "price": "7,89€",
+            "all_prices": [
+                "7,89€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/13_03_24/89a763b8-7efa-4acc-996c-d2714d0766c4_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
             "title": "Κωστηλάτας Φυσικό Μεταλλικό Νερό 6x1,5lt",
             "price": "0,19€",
             "all_prices": [
@@ -654,31 +591,26 @@
             "supermarket": "My Market"
         },
         {
-            "title": "Τρίπολη Βαρελίσιο Τυρί Προέλευσης Ελλάδας Τιμή Κιλού",
-            "price": "7,90€",
+            "title": "ΝΟΥΝΟΥ Family Γάλα 3,6% Λιπαρά 1,5lt",
+            "price": "2,21€",
             "all_prices": [
-                "7,90€"
+                "2,95€",
+                "1,97€",
+                "1,47€",
+                "2,95€",
+                "2,21€"
             ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/13_03_24/89a763b8-7efa-4acc-996c-d2714d0766c4_E1.jpg",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/08_07_25/fbc1194d-2d05-4d2e-9382-44870519360f_EH.jpg",
             "supermarket": "My Market"
         },
         {
             "title": "Το Χωρικό Μπούτι Κοτόπουλου Νωπό Τιμή Κιλού",
-            "price": "5,24€",
+            "price": "4,66€",
             "all_prices": [
                 "5,82€",
-                "5,24€"
+                "4,66€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/16_01_21/5a5f5567-9af4-42d7-9188-4dbf41b8ed76_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
-            "title": "Κάστανα Ελληνικά Ποιότητα Α Τιμή Κιλού",
-            "price": "5,99€",
-            "all_prices": [
-                "5,99€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/01_02_22/4d576f53-ab45-4384-bcd5-112f8035a70a_E1.jpg",
             "supermarket": "My Market"
         },
         {
@@ -691,12 +623,16 @@
             "supermarket": "My Market"
         },
         {
-            "title": "Pummaro Χυμός Τομάτας 2x500gr",
-            "price": "1,61€",
+            "title": "ΝΟΥΝΟΥ Γάλα Family 1,5% Λιπαρά 1,5lt",
+            "price": "2,21€",
             "all_prices": [
-                "1,61€"
+                "2,95€",
+                "1,97€",
+                "1,47€",
+                "2,95€",
+                "2,21€"
             ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/08_03_25/c1d133ba-2d7d-4b4e-a775-a374ba340320_E1.jpg",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/10_03_26/e00b3f54-54b8-4170-b2ce-77a98822ec4f_EH.jpg",
             "supermarket": "My Market"
         },
         {
@@ -709,62 +645,48 @@
             "supermarket": "My Market"
         },
         {
-            "title": "Σφακιανές Μαδάρες Γραβιέρα Κρήτης Ποπ Τιμή Κιλού",
-            "price": "12,98€",
+            "title": "Pummaro Χυμός Τομάτας 2x500gr",
+            "price": "1,61€",
             "all_prices": [
-                "12,98€"
+                "1,61€"
             ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/12_04_24/1901775a-2d78-4cc1-8cf2-b88443965d26_E1.jpg",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/08_03_25/c1d133ba-2d7d-4b4e-a775-a374ba340320_E1.jpg",
             "supermarket": "My Market"
         },
         {
-            "title": "Alfa Τορτίγια Κλασσική 6τεμ 370gr",
-            "price": "4,62€",
+            "title": "Θράκης Γεύσεις Γαλοπούλα Καπνιστή Τοστ Τιμή Κιλού",
+            "price": "8,20€",
             "all_prices": [
-                "6,93€",
-                "6,24€",
-                "4,16€",
-                "6,93€",
-                "2,31€",
-                "4,62€"
+                "8,20€"
             ],
-            "image": "https://cdn.mymarket.gr/images/kerdizw-kathimerina.png",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/11_02_21/5fbd724f-6636-44d4-a0b5-78bccf5de449_E1.jpg",
             "supermarket": "My Market"
         },
         {
-            "title": "Παπαδοπούλου Ψωμί Τοστ Γεύση2 Σταρένιο 700gr",
-            "price": "2,24€",
+            "title": "ΝΟΥΝΟΥ Συμπυκνωμένο Γάλα Light 400gr",
+            "price": "2,53€",
             "all_prices": [
-                "2,24€"
+                "2,53€"
             ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/08_06_23/c7104265-12d5-462a-816d-6aa85b05a599_E1.jpg",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/11_03_26/e3f781c2-fdfc-4a03-86b7-70ef27374967_EH.jpg",
             "supermarket": "My Market"
         },
         {
-            "title": "Ξυνό Ανθρακούχο Νερό 250ml",
-            "price": "0,82€",
+            "title": "ΝΟΥΝΟΥ Συμπυκνωμένο Γάλα Light Multipack 6x400gr",
+            "price": "2,52€",
             "all_prices": [
-                "0,92€",
-                "0.10€",
-                "3,68€",
-                "3,28€",
-                "0,92€",
-                "0,82€"
+                "2,52€"
             ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/19_05_21/81a5e64b-7eaf-41a6-9a5e-b97a6912117e_E1.jpg",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/06_03_26/04ceb0e8-6a62-44ee-9179-da980919b9ef_EH.jpg",
             "supermarket": "My Market"
         },
         {
-            "title": "Χρυσά Αυγά Φρέσκα 10άδα",
-            "price": "3,09€",
+            "title": "ΝΟΥΝΟΥ Συμπυκνωμένο Γάλα 400gr",
+            "price": "2,53€",
             "all_prices": [
-                "3,86€",
-                "0,39€",
-                "0,31€",
-                "3,86€",
-                "3,09€"
+                "2,53€"
             ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/11_07_23/7422d4d1-7eb5-4456-839f-bde60d24c8a4_E1.jpg",
+            "image": "https://cdn.mymarket.gr/images/styles/medium/11_03_26/c67de7d2-db91-484e-8c9e-b1a99d457085_EH.jpg",
             "supermarket": "My Market"
         }
     ]
