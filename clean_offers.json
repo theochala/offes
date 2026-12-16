@@ -1,14 +1,14 @@
 {
-    "updated_at": "2026-12-16 03:37:25",
-    "total_offers": 78,
+    "updated_at": "2026-12-16 18:48:23",
+    "total_offers": 82,
     "offers": [
         {
-            "title": "Κέρδος 30%",
-            "price": "7,25 €",
+            "title": "Κέρδος 20%",
+            "price": "11,6 €",
             "all_prices": [
-                "7,25 €"
+                "11,6 €"
             ],
-            "image": "https://static.ab.gr/medias/sys_master/products/he9/hc2/10678477815838.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "image": "https://static.ab.gr/medias/sys_master/h22/h17/10125492420638.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
@@ -30,12 +30,66 @@
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
-            "title": "Κέρδος 20%",
-            "price": "10,26 €",
+            "title": "Κέρδος 30%",
+            "price": "7,25 €",
             "all_prices": [
-                "10,26 €"
+                "7,25 €"
             ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h7a/hfe/10122897162270.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "image": "https://static.ab.gr/medias/sys_master/products/he9/hc2/10678477815838.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "Κέρδος 25.16%",
+            "price": "7,95 €",
+            "all_prices": [
+                "7,95 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/h73/h11/10560180650014.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "Κέρδος 7.65%",
+            "price": "9,15 €",
+            "all_prices": [
+                "9,15 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/h0e/hc9/10630302859294.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "Κέρδος 15.27%",
+            "price": "16,38 €",
+            "all_prices": [
+                "16,38 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/h8f/hc8/10653734174750.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "Κέρδος 9.45%",
+            "price": "15,45 €",
+            "all_prices": [
+                "15,45 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/h5e/h23/10199667376158.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "Κέρδος 4.22%",
+            "price": "15,65 €",
+            "all_prices": [
+                "15,65 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/h5c/hba/9879786586142.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "Κέρδος 16.48%",
+            "price": "17,9 €",
+            "all_prices": [
+                "17,9 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/haa/h63/10592544555038.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
@@ -45,24 +99,6 @@
                 "8,85 €"
             ],
             "image": "https://static.ab.gr/medias/sys_master/products/h3a/h44/10603610439710.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "Κέρδος 15.27%",
-            "price": "16,38 €",
-            "all_prices": [
-                "16,38 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/h0f/h64/9989138546718.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "Κέρδος 17.52%",
-            "price": "7,21 €",
-            "all_prices": [
-                "7,21 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/hce/h48/10549930262558.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
@@ -197,10 +233,10 @@
         },
         {
             "title": "Lurpak Βούτυρο Ανάλατο 250γρ",
-            "price": "11,96€",
+            "price": "11,16€",
             "all_prices": [
-                "2.99€",
-                "11,96€"
+                "2.79€",
+                "11,16€"
             ],
             "image": "https://masoutisimagesneu.blob.core.windows.net/images/ExportOffers/SIVMAKUFUE20261201080313.webp",
             "supermarket": "Κρητικός"
@@ -577,15 +613,6 @@
             "supermarket": "My Market"
         },
         {
-            "title": "Αβοκάντο Ωριμασμένο Εισαγωγής Τιμή Κιλού",
-            "price": "6,99€",
-            "all_prices": [
-                "6,99€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/09_04_21/44b6a27c-682d-4674-b96a-f7d30911e634_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
             "title": "Melissa Σπαγγέτι Νο 6 500gr",
             "price": "0,72€",
             "all_prices": [
@@ -594,6 +621,15 @@
                 "0,72€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/10_12_24/1738cd56-b586-4bea-ab55-73b75f1dfa3e_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
+            "title": "Αβοκάντο Ωριμασμένο Εισαγωγής Τιμή Κιλού",
+            "price": "6,99€",
+            "all_prices": [
+                "6,99€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/09_04_21/44b6a27c-682d-4674-b96a-f7d30911e634_E1.jpg",
             "supermarket": "My Market"
         },
         {
