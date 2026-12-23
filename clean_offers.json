@@ -1,23 +1,32 @@
 {
-    "updated_at": "2026-12-22 15:43:16",
-    "total_offers": 87,
+    "updated_at": "2026-12-23 15:40:33",
+    "total_offers": 86,
     "offers": [
         {
             "title": "Κέρδος 20%",
-            "price": "11,16 €",
+            "price": "9,44 €",
             "all_prices": [
-                "11,16 €"
+                "9,44 €"
             ],
-            "image": "https://static.ab.gr/medias/sys_master/products/hb4/hb6/10329351159838.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "image": "https://static.ab.gr/medias/sys_master/products/he8/h11/10509205110814.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
             "title": "Κέρδος 15%",
-            "price": "8,5 €",
+            "price": "7,36 €",
             "all_prices": [
-                "8,5 €"
+                "7,36 €"
             ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h77/hc4/10402938486814.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "image": "https://static.ab.gr/medias/sys_master/products/h45/h85/10389759557662.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "Κέρδος 50%",
+            "price": "4,50 €",
+            "all_prices": [
+                "4,50 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/h7d/he7/10125381533726.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
@@ -30,30 +39,12 @@
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
-            "title": "Κέρδος 50%",
-            "price": "13,45 €",
-            "all_prices": [
-                "13,45 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h91/hb4/10371889954846.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
             "title": "Κέρδος 15.08%",
             "price": "9,95 €",
             "all_prices": [
                 "9,95 €"
             ],
             "image": "https://static.ab.gr/medias/sys_master/hd0/h84/9869953237022.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "Κέρδος 25.16%",
-            "price": "7,95 €",
-            "all_prices": [
-                "7,95 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h73/h11/10560180650014.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
@@ -66,15 +57,6 @@
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
-            "title": "Κέρδος 15.69%",
-            "price": "12,75 €",
-            "all_prices": [
-                "12,75 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/he4/hb4/9869937836062.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
             "title": "Κέρδος 15.53%",
             "price": "10,95 €",
             "all_prices": [
@@ -84,39 +66,66 @@
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
-            "title": "Κέρδος 9.45%",
-            "price": "15,45 €",
+            "title": "Κέρδος 15.3%",
+            "price": "18,95 €",
             "all_prices": [
-                "15,45 €"
+                "18,95 €"
             ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h5e/h23/10199667376158.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "image": "https://static.ab.gr/medias/sys_master/h90/hcb/9869943078942.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
-            "title": "Κέρδος 15.17%",
-            "price": "33,95 €",
+            "title": "Κέρδος 15.04%",
+            "price": "19,95 €",
             "all_prices": [
-                "33,95 €"
+                "19,95 €"
             ],
-            "image": "https://static.ab.gr/medias/sys_master/hf7/h24/9869921320990.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "image": "https://static.ab.gr/medias/sys_master/hd2/h1a/9869940457502.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
-            "title": "Κέρδος 15.25%",
-            "price": "22,95 €",
+            "title": "Κέρδος 25.68%",
+            "price": "14,25 €",
             "all_prices": [
-                "22,95 €"
+                "14,25 €"
             ],
-            "image": "https://static.ab.gr/medias/sys_master/h9c/h0f/10125552943134.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "image": "https://static.ab.gr/medias/sys_master/h7a/h7a/10125584302110.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
-            "title": "Κέρδος 15.03%",
-            "price": "23,95 €",
+            "title": "Κέρδος 10%",
+            "price": "8,08 €",
             "all_prices": [
-                "23,95 €"
+                "8,08 €"
             ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h04/hd7/10156479938590.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "image": "https://static.ab.gr/medias/sys_master/products/he3/h18/10570355802142.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "Κέρδος 15.27%",
+            "price": "16,38 €",
+            "all_prices": [
+                "16,38 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/h8f/hc8/10653734174750.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "Κέρδος 16.48%",
+            "price": "17,9 €",
+            "all_prices": [
+                "17,9 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/haa/h63/10592544555038.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
+            "supermarket": "ΑΒ Βασιλόπουλος"
+        },
+        {
+            "title": "Κέρδος 35.21%",
+            "price": "16,9 €",
+            "all_prices": [
+                "16,9 €"
+            ],
+            "image": "https://static.ab.gr/medias/sys_master/products/h3e/h7f/10614278619166.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
@@ -126,24 +135,6 @@
                 "8,85 €"
             ],
             "image": "https://static.ab.gr/medias/sys_master/products/h3a/h44/10603610439710.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "Κέρδος 15.44%",
-            "price": "12,95 €",
-            "all_prices": [
-                "12,95 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/h0a/h41/10156511789086.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-            "supermarket": "ΑΒ Βασιλόπουλος"
-        },
-        {
-            "title": "Κέρδος 3.52%",
-            "price": "11,35 €",
-            "all_prices": [
-                "11,35 €"
-            ],
-            "image": "https://static.ab.gr/medias/sys_master/products/hfb/h56/10603661951006.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
             "supermarket": "ΑΒ Βασιλόπουλος"
         },
         {
@@ -838,6 +829,17 @@
             "supermarket": "My Market"
         },
         {
+            "title": "Τρίκκη Λευκό Τυρί Αγελαδινό Δοχείο Ελληνικό Tιμή Κιλού",
+            "price": "5,65€",
+            "all_prices": [
+                "9,45€",
+                "5,85€",
+                "5,65€"
+            ],
+            "image": "https://cdn.mymarket.gr/images/styles/medium/11_01_24/c8e3967a-98ae-497b-a68b-563cf66fe2a7_E1.jpg",
+            "supermarket": "My Market"
+        },
+        {
             "title": "Το Χωρικό Μπούτι Κοτόπουλου Νωπό Τιμή Κιλού",
             "price": "4,66€",
             "all_prices": [
@@ -869,17 +871,6 @@
                 "1,73€"
             ],
             "image": "https://cdn.mymarket.gr/images/styles/medium/14_05_25/d07b51ac-3404-4e7e-90aa-7cb1c45d3cf9_E1.jpg",
-            "supermarket": "My Market"
-        },
-        {
-            "title": "Θράκης Γεύσεις Γαλοπούλα Καπνιστή Τοστ Τιμή Κιλού",
-            "price": "8,20€",
-            "all_prices": [
-                "10,65€",
-                "8,20€",
-                "8,20€"
-            ],
-            "image": "https://cdn.mymarket.gr/images/styles/medium/11_02_21/5fbd724f-6636-44d4-a0b5-78bccf5de449_E1.jpg",
             "supermarket": "My Market"
         }
     ]
